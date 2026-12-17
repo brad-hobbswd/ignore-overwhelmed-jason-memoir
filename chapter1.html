@@ -80,5 +80,11 @@ It was the first crack in the wall he had lived behind for years. It was the beg
 
 <script src="script.js"></script>
 
+<div id="site-shared-footer"></div>
+<script>
+fetch("footer.html")
+  .then(response => response.text())
+  .then(markup => { document.getElementById("site-shared-footer").innerHTML = markup; });
+</script>
 </body>
 </html>
