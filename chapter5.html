@@ -83,5 +83,11 @@ And the parts of his story he could not yet give voice to would one day become t
 
 <script src="script.js"></script>
 
+<div id="site-shared-footer"></div>
+<script>
+fetch("footer.html")
+  .then(response => response.text())
+  .then(markup => { document.getElementById("site-shared-footer").innerHTML = markup; });
+</script>
 </body>
 </html>
