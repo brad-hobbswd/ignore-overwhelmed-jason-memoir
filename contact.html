@@ -20,5 +20,9 @@
 <a class="back" href="index.html">← Return to the book</a>
 </section>
 </main>
+<div id="footer"></div>
+<script>
+fetch("footer.html").then(response=>{if(!response.ok)throw new Error("Footer failed to load");return response.text();}).then(markup=>{document.getElementById("footer").innerHTML=markup;}).catch(error=>console.error("Footer could not be loaded.",error));
+</script>
 </body>
 </html>
